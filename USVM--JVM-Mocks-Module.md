@@ -29,6 +29,13 @@
 В `usvm-jvm` уже есть подобная логика для генерации тестов без тел методов. В моем случае нужны, наоборот, конфигурации. 
 - Класс `UTest`, который в `usvm-jvm` в дальнейшем преобразуется в код (с помощью модуля `usvm-jvm-rendering`), содержит и инструкции (`UTestInst`). Было принято решение создать новый тип инструкций (`UTestMockInst`), чтобы переиспользовать возможности рендера и сформировать конфигурации в виде `Mockito.when(...).thenReturn(...)`. Далее оставалось только совместить конфигурации и изначальный тест.
 
+#### Замечание
+Модуль `usvm-jvm-rendering` написан не мной. Он и еще несколько файлов были "подтянуты" из ветки `spring` с помощью команды:
+```
+git checkout spring -- usvm-jvm-rendering usvm-jvm/usvm-jvm-test-api/src/main/kotlin/org/usvm/test/api/Api.kt usvm-jvm/usvm-jvm-test-api/src/main/kotlin/org/usvm/test/api/JcTestExecutorDecoderApi.kt
+```
+Из-за большого количества конфликтов между ветками `spring` и `main` merge был неоптимальным решением.
+
 ## API
 Для использования новой функциональности:
 1. Разместить тестовые файлы `.java` в [директории](https://github.com/sofyak0zyreva/usvm/tree/mocks2/usvm-jvm-mocks/src/samples/java/org/usvm/samples).
