@@ -31,8 +31,8 @@
 
 ## API
 Для использования новой функциональности:
-1. Разместить тестовые файлы `.java` в [директории](./usvm-jvm-mocks/src/samples/java/org/usvm/samples/).
-2. Создать тест (на тест) [здесь](./usvm-jvm-mocks/src/test/kotlin/org/usvm/samples/) по шаблону:
+1. Разместить тестовые файлы `.java` в [директории](https://github.com/sofyak0zyreva/usvm/tree/mocks2/usvm-jvm-mocks/src/samples/java/org/usvm/samples).
+2. Создать тест (на тест) [здесь](https://github.com/sofyak0zyreva/usvm/tree/mocks2/usvm-jvm-mocks/src/test/kotlin/org/usvm/samples) по шаблону:
 
 ```kotlin
 package org.usvm.samples
@@ -63,8 +63,8 @@ class ExampleTest : MocksTestRunner() {
 
 
 `_` должно быть на 1 больше, чем аргументов у тестируемой функции.
-Далее просто необходимо запустить тест (или все тесты с помощью `./gradlew :usvm-jvm-mocks:test`). По завершении исполнения в папке [testOutput](./usvm-jvm-mocks/src/samples/java/org/usvm/samples/testOutput) появится полностью готовый к использованию тест.
+Далее просто необходимо запустить тест (или все тесты с помощью `./gradlew :usvm-jvm-mocks:test`). По завершении исполнения в папке [testOutput](https://github.com/sofyak0zyreva/usvm/tree/mocks2/usvm-jvm-mocks/src/samples/java/org/usvm/samples/testOutput) появится полностью готовый к использованию тест.
 
 
 ## Тестирование
-В [тестах](./usvm-jvm-mocks/src/test/kotlin/org/usvm/samples/) проверяется, что символьный движок завершил исполнение, рендер отработал и файл с полноценным текстом сохранился в нужную [директорию](./usvm-jvm-mocks/src/samples/java/org/usvm/samples/testOutput).
+В [тестах](https://github.com/sofyak0zyreva/usvm/tree/mocks2/usvm-jvm-mocks/src/test/kotlin/org/usvm/samples) проверяется, что символьный движок завершил исполнение, рендер отработал и файл с полноценным текстом сохранился в нужную [директорию](https://github.com/sofyak0zyreva/usvm/tree/mocks2/usvm-jvm-mocks/src/samples/java/org/usvm/samples/testOutput).
